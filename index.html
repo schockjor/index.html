@@ -17,8 +17,7 @@ th, td {
 <h1>Sewing Lessons</h1>
 <p>by Jojo Schock</p>
 
-<button id="openBtn">Pricing</button>
-<dialog id="myDialog" closedby="any">
+<Details>
   <p>
     Pricing goes towards tuition only. Supplies larger than scraps of fabric must be brought by the student.
   </p>
@@ -43,27 +42,13 @@ th, td {
 </table>
 </p>
 <p>
-  Late cancellation fee = (pricing) x (time reserved)/2
+  Late cancellation fee = (pricing)x(time reserved)/2
 </br>
   *If the supported tier is out of budget, message Jojo to ask about skill trades.
 </p>
   
   </p>
-  <button id="closeBtn">Close</button>
-</dialog>
-
-<script>
-const dialog = document.getElementById("myDialog");
-
-document.getElementById("openBtn").addEventListener("click", () => {
-  dialog.showModal();
-});
-
-document.getElementById("closeBtn").addEventListener("click", () => {
-  dialog.close();
-});
-</script>
-
+</Details>
   
 </center>
 </body>
