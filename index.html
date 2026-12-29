@@ -2,6 +2,20 @@
 <html>
 <head>
 <style>
+  .container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-color: green;
+  padding: 5px;
+  gap: 5px;
+}
+.container div {
+  background-color: #f1f1f1;
+  color: #000;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+}
 table, th, td {
   border: 1px solid black;
   border-collapse: collapse;
@@ -17,6 +31,7 @@ th, td {
 <title>Sewing Lessons</title>
 <div>by Jojo Schock</div>
 
+<div class = "container">
 <Details name ="pricing">
   <Summary>Pricing</Summary>
   <p>
@@ -85,7 +100,7 @@ Project Consult:
 </div>
 </Details>
   
-
+</div>
   
 </center>
 </body>
