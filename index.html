@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html>
-  <html>
 <head>
 <style>
 table, th, td {
@@ -18,8 +17,7 @@ th, td {
 <h1>Sewing Lessons</h1>
 <p>by Jojo Schock</p>
 
-<button id="openBtn">Open dialog</button>
-
+<button id="openBtn">Pricing</button
 <dialog id="myDialog" closedby="any">
   <p>
     
@@ -46,8 +44,17 @@ th, td {
   <button id="closeBtn">Close</button>
 </dialog>
 
-  
+<script>
+const dialog = document.getElementById("myDialog");
 
+document.getElementById("openBtn").addEventListener("click", () => {
+  dialog.showModal();
+});
+
+document.getElementById("closeBtn").addEventListener("click", () => {
+  dialog.close();
+});
+</script>
 
   
 
